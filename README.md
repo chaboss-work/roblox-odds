@@ -59,9 +59,9 @@ Put it in ServerScriptService and press Play.
 
 ## Full systems
 This module is the roll math from two complete kits, which add UI, saving, anti-exploit checks and tests:
-- [RNG Aura Roll Kit](https://chaboss-work.itch.io/rng-aura-roll-kit-luau): 30 auras, bonus rolls, pity, auto roll, index, odds list, saving. A [free 5-aura sampler](https://chaboss-work.itch.io/rng-aura-sampler-luau) is available too.
-- [Pet System Kit](https://chaboss-work.itch.io/pet-system-kit-luau): eggs, smooth following pets drawn on each device, odds above eggs, golden pets, saving.
-- [Roblox Kits Bundle](https://chaboss-work.itch.io/roblox-kits-bundle-luau): those two plus combat, anti-exploit, inventory saving and a simulator starter.
+- [RNG Aura Roll Kit](https://3d-room.exz.info/p/rng-aura-roll-kit): 30 auras, bonus rolls, pity, auto roll, index, odds list, saving. A [free 5-aura sampler](https://3d-room.exz.info/p/rng-aura-sampler-free) is available too.
+- [Pet System Kit](https://3d-room.exz.info/p/pet-system-kit): eggs, smooth following pets drawn on each device, odds above eggs, golden pets, saving.
+- [Roblox Kits Bundle](https://3d-room.exz.info/p/roblox-kits-bundle): those two plus combat, anti-exploit, inventory saving and a simulator starter.
 
 ## License
 MIT. Use it anywhere, including paid games.
